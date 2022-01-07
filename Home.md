@@ -1,0 +1,6 @@
+Welcome to the Probe wiki!
+Name____________________Address________hobbies
+1.Tejal.M.Shirodkar______Dharwad________reading novels
+2.Anusha.yaligar__________Garag_______singing
+3.Suresh.Kini____________Hubli_______listening to podcast
+4.Vimalanath____________Kittur______playing cricket
